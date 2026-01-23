@@ -1,0 +1,71 @@
+html,body{
+     height: 100%;
+    margin: 0;
+    font-size: 16px;
+    font-family: "lato",sans-serif;
+    font-weight: 400;
+    line-height: 1.8em;
+}
+.img1{
+    background-image: url(./image/c2d23a83f78c783ddb91c8558d93de414476dd85.jpg);
+    min-height: 100%;
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    
+}
+.img2{
+    background-image: url(./image/f2cfcd9ba36217807f24339e89dd387fbcb44306.jpg);
+    min-height: 100%;
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+     background-attachment: fixed;
+}
+.img3{
+    background-image: url(./image/0beb59cd863ac470511aeebdd4d8d82511b10009.jpg);
+    min-height: 400px;
+    position: relative;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+     background-attachment: fixed;
+}
+.text{
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    text-align: center;
+    color: white;
+    font-size: 27px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+.textbg{
+    background-color: rgb(59, 58, 58);
+    padding: 15px 8px;
+}
+.one{
+    padding: 50px 80px;
+    text-align: center;
+    background-color:rgba(255, 255, 255, 0.659) ;
+    color:rgb(59, 58, 58) ;
+}
+h2{
+   text-transform: uppercase;
+}
+.two{
+     padding: 50px 80px;
+    text-align: center;
+    color:rgba(255, 255, 255, 0.847) ;
+   background-color: rgb(59, 58, 58) ;
+}
+.three{
+     padding: 50px 80px;
+    text-align: center;
+    color:rgba(255, 255, 255, 0.847) ;
+   background-color: rgb(59, 58, 58) ;
+}
